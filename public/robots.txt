@@ -1,0 +1,21 @@
+# Robots.txt pour Restafy
+# https://restafy.shop
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://restafy.shop/sitemap.xml
+
+# Bloquer les pages coming-soon du crawl
+Disallow: /coming-soon
+
+# Autoriser Google et Bing a crawler tout
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Delai entre les requetes (en secondes)
+Crawl-delay: 1
